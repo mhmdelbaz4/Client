@@ -1,0 +1,29 @@
+:root {
+  --color-bg: #f7f4ef;
+  --color-surface: #fffcf7;
+  --color-text: #2a2a28;
+  --color-text-muted: #5c5a56;
+  --color-heading: #1c1c1a;
+  --color-accent: #1a3c34;
+  --color-border: rgba(26, 60, 52, 0.12);
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Source Sans 3', system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}

@@ -6,6 +6,13 @@
     "outDir": "./out-tsc/app",
     "types": []
   },
-  "include": ["src/**/*.ts"],
-  "exclude": ["src/**/*.spec.ts"]
+  "include": [
+    "src/**/*.ts",
+    "libs/controls/grid/simple-grid/**/*.ts",
+    "libs/controls/grid-sorted/**/*.ts"
+  ],
+  "exclude": [
+    "src/**/*.spec.ts",
+    "libs/**/*.spec.ts"
+  ]
 }
